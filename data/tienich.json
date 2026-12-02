@@ -64,5 +64,16 @@
     "fileSize": 0,
     "download": false,
     "note": "Nhiệm vụ của tool này là tách nhạc ra để mình lồng tiếng của mình vào, sau đó làm video kiểu video lồng tiếng, hoặc lọc tiếng ồn, tạp âm."
+  },
+  {
+    "id": "mx5tbjlmoe2d0",
+    "name": "Tải Video 3 Nền Tảng",
+    "icon": "uploads/icons/mx5tdqzk-tai-video-3-nen-tang.png",
+    "url": "https://downloadall.vercel.app/",
+    "file": "",
+    "fileName": "",
+    "fileSize": 0,
+    "download": false,
+    "note": "Tải video Tiktok , Facebook , Youtube \n- Chất lượng cao\n- Không quảng cáo \n- Đang Fix của Youtube nên có link dự phòng"
   }
 ]
