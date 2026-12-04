@@ -75,5 +75,16 @@
     "fileSize": 0,
     "download": false,
     "note": "Tải video Tiktok , Facebook , Youtube \n- Chất lượng cao\n- Không quảng cáo \n- Đang Fix của Youtube nên có link dự phòng"
+  },
+  {
+    "id": "mx8r3mh21ofki",
+    "name": "Clone Giọng TTS",
+    "icon": "uploads/icons/mx8r4wc3-clone-giong-tts.png",
+    "url": "https://huggingface.co/spaces/k2-fsa/OmniVoice",
+    "file": "",
+    "fileName": "",
+    "fileSize": 0,
+    "download": false,
+    "note": "Tạo audio text to speed với giọng của  bạn hay 1 giọng bất kỳ"
   }
 ]
